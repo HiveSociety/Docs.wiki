@@ -1,9 +1,19 @@
 API of HTTP requests between Client & Server
 
-### QUESTION & ANSWERS 
+### USER (system) 
+### EVENTS (system)
+### INTEREST (system)
+### APPS (system) 
+### COMMENTS (system)
 
-### VOTING
+### QA (app) 
 
-### USER
+### VOTING (app) 
 
-### TRIBES (group messaging) 
+### TRIBES (app) 
+
+### NEWS (app)
+
+### PEOPLE (app) 
+
+
