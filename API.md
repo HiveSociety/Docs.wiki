@@ -7,6 +7,12 @@ API of HTTP requests between Client & Server
 ### COMMENTS (system)
 
 ### QA (app) 
+`{
+
+}
+`
+
+* qa_create 
 
 ### VOTING (app) 
 
