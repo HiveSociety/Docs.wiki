@@ -6,9 +6,11 @@ API of HTTP requests between Client & Server
 ***
 ### INTEREST (system)
 ***
-### APPS (system) 
+### APPS (system)
 ***
-### COMMENTS (system)
+### WALLET (system)
+***
+### COMMENTS (app level)
 ***
 ### QA (app) 
 
@@ -34,5 +36,6 @@ time:"timestamp", comments:[{},{}], id}
 ### NEWS (app)
 ***
 ### PEOPLE (app) 
+
 
 
