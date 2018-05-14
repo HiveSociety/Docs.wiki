@@ -56,7 +56,7 @@ title:"what is ... ?",
 text:"question details", 
 interest:"programming", 
 creator:"user0", 
-voters:["user1", "user2"], 
+upvoters:["user1", "user2"], 
 time:"timestamp", comments:[{},{}], id}
 ```
 
@@ -68,6 +68,28 @@ time:"timestamp", comments:[{},{}], id}
 
 ***
 ### VOTING (app) 
+
+
+```javascript
+voting_object = {
+creator:"creator_id", // author 
+id:"someid", // unique id of voting object
+title:"text of voting", 
+options:[{title:"option 1 title to vote for"}, voters:["user_id1", "user_id2" ]}], 
+time:"timestamp", 
+upvoters:["user1", "user2"] //upvoters for all voting object 
+}
+
+voting_options = {title:"option 1 title to vote for"}, voters:["user_id1", "user_id2" ]} // option to vote for
+
+```
+
+* **voting_create**    | (title options creator_id)  >>> voting_object_id|false // create vote object
+* **voting_edit**                    | (voting_object title options )  >>>  true|false // edit vote object
+* **voting_get**                | (voting_object )  >>> voting_object  
+* **voting_upvote**           | (voting_object )  >>> true|false
+* **voting_list**                   | (offset size)  >>> [voting_object1 , voting_object2 ... ]
+
 ***
 ### TRIBES (app) 
 ***
