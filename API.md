@@ -3,11 +3,33 @@ API of HTTP requests between Client & Server
 ### USER (system) 
 ***
 ### EVENTS (system)
+
+
+```javascript
+event_object = {
+text:"event description", 
+id:"eventid", 
+userid:"userid", // whose event is this, if userid=system then it is system event and public to all
+eventtype:"eventtype", 
+tiem:"timestamp", 
+data:["user1", "user2"]
+}
+```
+
+* **app_add** (internal call)    | (name_en description)  >>> true|false
+* **app_get**                    | (id)  >>> app_object 
+* **app_getall**                | ()  >>> [app_object1, app_object2 ...]
+* **app_edit** (internal call)          | (name_en description id)  >>> true|false
+
+
+
 ***
 ### INTEREST (system)
+
+* **interests_get**           | ()  >>> [{name_en, id}, ...] // returns all interests in hive
+
 ***
 ### APPS (system) - all user apps on platform
-
 
 ```javascript
 app_object = {
@@ -24,8 +46,7 @@ users:["user1", "user2"]
 * **app_edit** (internal call)          | (name_en description id)  >>> true|false
 
 ***
-### WALLET (system)
-***
+
 ### COMMENTS (app level)
 
 
@@ -90,14 +111,20 @@ voting_options = {title:"option 1 title to vote for"}, voters:["user_id1", "user
 * **voting_upvote**           | (voting_object )  >>> true|false
 * **voting_list**                   | (offset size)  >>> [voting_object1 , voting_object2 ... ]
 
+
+### PEOPLE (app) 
+
+* **people_search** (not implemented)     | (interest search_string)  >>> [user_object1,  user_object2... ]
+* **people_list**                    | (from size)  >>> [user_object1,  user_object2... ]
+
+***
+### HOWTO(app) 
+***
+### WALLET (system)
 ***
 ### TRIBES (app) 
 ***
 ### NEWS (app)
 ***
-### PEOPLE (app) 
-***
-### HOWTO(app) 
-
 
 
