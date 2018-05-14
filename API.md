@@ -135,7 +135,7 @@ voting_options = {title:"option 1 title to vote for"}, voters:["user_id1", "user
 * **voting_upvote**           | (voting_object )  >>> true|false
 * **voting_list**                   | (offset size)  >>> [voting_object1 , voting_object2 ... ]
 
-
+***
 ### PEOPLE (app) 
 
 * **people_search** (not implemented)     | (interest search_string)  >>> [user_object1,  user_object2... ]
