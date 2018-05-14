@@ -1,6 +1,34 @@
 API of HTTP requests between Client & Server
  
 ### USER (system) 
+
+
+```javascript
+// public user data
+
+user_object = {
+fname:"some app", //first name
+lname:"some app", //last name
+id:"userid", 
+interests:["interest_id1", "interest_id1"], 
+registerd_date: "timestamp",
+apps:["app1", "app2"], 
+contacts:["user1", "user2"], 
+karma:121, 
+email:"email@gmail.com", 
+badges:["badge1"], 
+}
+```
+
+* **user_register**      | (id fname lname email)  >>> true|false
+* **user_get**                    | (id)  >>> user_object 
+* **user_addcontact**                | (contact_id)  >>> true|false
+* **user_update**           | (id fname lname email)  >>> true|false
+* **user_installapp**           | (appid installoption)  >>> true|false // install|uninstall app
+* **user_login**           | (id)  >>> true|false
+* **user_logout**           | ()  >>> true|false
+
+
 ***
 ### EVENTS (system)
 
@@ -12,15 +40,11 @@ id:"eventid",
 userid:"userid", // whose event is this, if userid=system then it is system event and public to all
 eventtype:"eventtype", 
 tiem:"timestamp", 
-data:["user1", "user2"]
+data: "some editional data"
 }
 ```
 
-* **app_add** (internal call)    | (name_en description)  >>> true|false
-* **app_get**                    | (id)  >>> app_object 
-* **app_getall**                | ()  >>> [app_object1, app_object2 ...]
-* **app_edit** (internal call)          | (name_en description id)  >>> true|false
-
+* **events_get** (offset size)    | (name_en description)  >>> [event_object1, event_object2 ]
 
 
 ***
