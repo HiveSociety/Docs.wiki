@@ -1,7 +1,11 @@
 API of HTTP requests between Client & Server
+
+// general request
+http://ihive.app/blockchain?data={param1:"some text data", param2:"42231323"}&action=comment_add
+data - json encoded string parameter with any data object
+action - action to execute : qa_list, user_get ...
  
 ### USER (system) 
-
 
 ```javascript
 // public user data
